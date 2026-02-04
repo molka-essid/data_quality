@@ -1,0 +1,49 @@
+You are a database expert analyzing a dataset called 'balance+scale'.
+
+I'm showing you a SAMPLE of 50 rows from this dataset.
+
+COLUMNS:
+  - class: object, 3 unique values, examples: ['B', 'R', 'L']
+  - left_weight: int64, 1 unique values, examples: [1]
+  - left_distance: int64, 2 unique values, examples: [1, 2]
+  - right_weight: int64, 5 unique values, examples: [1, 2, 3, 4, 5]
+  - right_distance: int64, 5 unique values, examples: [1, 2, 3, 4, 5]
+
+SAMPLE DATA (first 10 rows):
+  class  left_weight  left_distance  right_weight  right_distance
+0     B            1              1             1               1
+1     R            1              1             1               2
+2     R            1              1             1               3
+3     R            1              1             1               4
+4     R            1              1             1               5
+5     R            1              1             2               1
+6     R            1              1             2               2
+7     R            1              1             2               3
+8     R            1              1             2               4
+9     R            1              1             2               5
+
+Based ONLY on this sample, suggest functional dependencies (FDs) that you think are likely to hold.
+
+A functional dependency X -> Y means: "if two rows have the same value for X, they must have the same value for Y"
+
+Please provide:
+1. A list of functional dependencies you think are likely (format: "Column1,Column2 -> Column3")
+2. Your confidence level for each (high/medium/low)
+3. Your reasoning for each FD
+
+Important:
+- Only suggest FDs based on what you see in THIS SAMPLE
+- Consider domain knowledge (e.g., StudentID -> Email makes sense)
+- Avoid trivial dependencies (like Column -> Column)
+- Focus on meaningful relationships
+
+Please format your response as JSON:
+{
+  "suggested_fds": [
+    {
+      "fd": "LHS -> RHS",
+      "confidence": "high/medium/low",
+      "reasoning": "explanation"
+    }
+  ]
+}

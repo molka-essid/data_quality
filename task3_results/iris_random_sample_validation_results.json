@@ -1,0 +1,30 @@
+[
+  {
+    "fd": "sepal_length,sepal_width -> petal_width",
+    "llm_confidence": "medium",
+    "llm_reasoning": "In this sample, each combination of sepal length and width appears to correspond to a single petal width. However, there may be exceptions outside the sample.",
+    "holds_on_sample": true,
+    "holds_on_full": false,
+    "validity_on_sample": "100.00%",
+    "validity_on_full": "98.36%",
+    "violations_sample": 0,
+    "violations_full": 2,
+    "is_minimal": true,
+    "in_algorithmic_fds": false,
+    "classification": "FALSE_POSITIVE_SAMPLE_BIAS"
+  },
+  {
+    "fd": "petal_length,petal_width -> sepal_length",
+    "llm_confidence": "low",
+    "llm_reasoning": "Petal dimensions could partially determine sepal length, but variability is observed even within species, so this dependency is weak in the sample.",
+    "holds_on_sample": false,
+    "holds_on_full": false,
+    "validity_on_sample": "26.32%",
+    "validity_on_full": "25.93%",
+    "violations_sample": 14,
+    "violations_full": 20,
+    "is_minimal": true,
+    "in_algorithmic_fds": false,
+    "classification": "FALSE_POSITIVE_MISLEADING"
+  }
+]

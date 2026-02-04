@@ -1,0 +1,24 @@
+{
+  "suggested_fds": [
+    {
+      "fd": "left_weight, left_distance, right_weight, right_distance -> class",
+      "confidence": "high",
+      "reasoning": "In all shown samples, the class (L, R, or B) appears to be fully determined by the combination of the four physical attributes. No two rows with the same values for all four attributes map to different class labels in the samples, which aligns with the balance-scale domain logic."
+    },
+    {
+      "fd": "left_weight, left_distance -> class",
+      "confidence": "low",
+      "reasoning": "In some samples, identical left_weight and left_distance values often correspond to the same class, but this is not guaranteed because the right side can differ. The dependency seems to hold only incidentally in parts of the sample."
+    },
+    {
+      "fd": "right_weight, right_distance -> class",
+      "confidence": "low",
+      "reasoning": "Similarly, the right side alone sometimes correlates with the class in the sample, but there are plausible counterexamples where the left side would change the outcome, so this FD is weak."
+    },
+    {
+      "fd": "class, left_weight, left_distance -> right_weight, right_distance",
+      "confidence": "low",
+      "reasoning": "For a few repeated (class, left_weight, left_distance) combinations, the right-side attributes appear fixed in the sample. However, this is likely an artifact of sampling rather than a true functional dependency."
+    }
+  ]
+}

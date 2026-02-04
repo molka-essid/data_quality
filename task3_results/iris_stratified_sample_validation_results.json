@@ -1,0 +1,16 @@
+[
+  {
+    "fd": "sepal_length,sepal_width -> petal_width",
+    "llm_confidence": "medium",
+    "llm_reasoning": "Similar pattern observed in stratified sample",
+    "holds_on_sample": false,
+    "holds_on_full": false,
+    "validity_on_sample": "97.78%",
+    "validity_on_full": "98.36%",
+    "violations_sample": 1,
+    "violations_full": 2,
+    "is_minimal": true,
+    "in_algorithmic_fds": false,
+    "classification": "APPROXIMATE_FD_HIGH"
+  }
+]

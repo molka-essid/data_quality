@@ -1,0 +1,16 @@
+[
+  {
+    "fd": "length,diameter,height -> whole_weight",
+    "llm_confidence": "medium",
+    "llm_reasoning": "Biased sample confirms dimensional dependencies",
+    "holds_on_sample": false,
+    "holds_on_full": false,
+    "validity_on_sample": "97.96%",
+    "validity_on_full": "81.16%",
+    "violations_sample": 1,
+    "violations_full": 626,
+    "is_minimal": true,
+    "in_algorithmic_fds": false,
+    "classification": "APPROXIMATE_FD_MEDIUM"
+  }
+]

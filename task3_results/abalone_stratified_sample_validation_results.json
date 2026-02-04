@@ -1,0 +1,16 @@
+[
+  {
+    "fd": "length,diameter,height -> whole_weight",
+    "llm_confidence": "medium",
+    "llm_reasoning": "Stratified sample shows dimensions predict weight",
+    "holds_on_sample": true,
+    "holds_on_full": false,
+    "validity_on_sample": "100.00%",
+    "validity_on_full": "81.16%",
+    "violations_sample": 0,
+    "violations_full": 626,
+    "is_minimal": true,
+    "in_algorithmic_fds": false,
+    "classification": "FALSE_POSITIVE_SAMPLE_BIAS"
+  }
+]

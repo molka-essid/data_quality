@@ -1,0 +1,30 @@
+[
+  {
+    "fd": "sex -> whole_weight",
+    "llm_confidence": "low",
+    "llm_reasoning": "While sex may influence size and weight, the sample shows overlapping weights between sexes, so this FD is not strongly supported.",
+    "holds_on_sample": false,
+    "holds_on_full": false,
+    "validity_on_sample": "0.00%",
+    "validity_on_full": "0.00%",
+    "violations_sample": 3,
+    "violations_full": 3,
+    "is_minimal": true,
+    "in_algorithmic_fds": false,
+    "classification": "FALSE_POSITIVE_MISLEADING"
+  },
+  {
+    "fd": "length,diameter,height -> whole_weight",
+    "llm_confidence": "medium",
+    "llm_reasoning": "Physical dimensions are likely predictive of whole_weight in abalones. In this sample, similar dimensions correspond to similar weights, though there may be small deviations.",
+    "holds_on_sample": false,
+    "holds_on_full": false,
+    "validity_on_sample": "97.96%",
+    "validity_on_full": "81.16%",
+    "violations_sample": 1,
+    "violations_full": 626,
+    "is_minimal": true,
+    "in_algorithmic_fds": false,
+    "classification": "APPROXIMATE_FD_MEDIUM"
+  }
+]

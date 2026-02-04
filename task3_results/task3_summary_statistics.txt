@@ -1,0 +1,32 @@
+================================================================================
+TASK 3 SUMMARY STATISTICS
+================================================================================
+
+OVERALL STATISTICS:
+  Total samples analyzed: 12
+  Total FDs suggested by LLM: 15
+  True positives: 4 (26.7%)
+  False positives: 8 (53.3%)
+  Not minimal: 0 (0.0%)
+
+PER-SAMPLE BREAKDOWN:
+--------------------------------------------------------------------------------
+Sample                                      Total    True+   False+
+--------------------------------------------------------------------------------
+iris_biased_sample                              1        0        1
+iris_random_sample                              2        0        2
+iris_stratified_sample                          1        0        0
+iris_top50_sample                               1        0        1
+balance+scale_biased_sample                     1        1        0
+balance+scale_random_sample                     2        1        1
+balance+scale_stratified_sample                 1        1        0
+balance+scale_top50_sample                      1        1        0
+abalone_biased_sample                           1        0        0
+abalone_random_sample                           2        0        1
+abalone_stratified_sample                       1        0        1
+abalone_top50_sample                            1        0        1
+
+KEY INSIGHTS:
+  - LLM false positive rate: 53.3%
+  - Non-minimal FD rate: 0.0%
+  - Average FDs per sample: 1.2

@@ -1,0 +1,16 @@
+[
+  {
+    "fd": "left_weight,left_distance,right_weight,right_distance -> class",
+    "llm_confidence": "high",
+    "llm_reasoning": "Stratified sample confirms the strong dependency on class",
+    "holds_on_sample": true,
+    "holds_on_full": true,
+    "validity_on_sample": "100.00%",
+    "validity_on_full": "100.00%",
+    "violations_sample": 0,
+    "violations_full": 0,
+    "is_minimal": true,
+    "in_algorithmic_fds": false,
+    "classification": "TRUE_POSITIVE_NEW_DISCOVERY"
+  }
+]

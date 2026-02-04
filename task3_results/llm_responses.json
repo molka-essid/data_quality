@@ -1,0 +1,125 @@
+{
+  "iris_random_sample": {
+    "suggested_fds": [
+      {
+        "fd": "sepal_length,sepal_width -> petal_width",
+        "confidence": "medium",
+        "reasoning": "In this sample, each combination of sepal length and width appears to correspond to a single petal width. However, there may be exceptions outside the sample."
+      },
+      {
+        "fd": "petal_length,petal_width -> sepal_length",
+        "confidence": "low",
+        "reasoning": "Petal dimensions could partially determine sepal length, but variability is observed even within species, so this dependency is weak in the sample."
+      }
+    ]
+  },
+  "iris_stratified_sample": {
+    "suggested_fds": [
+      {
+        "fd": "sepal_length,sepal_width -> petal_width",
+        "confidence": "medium",
+        "reasoning": "Similar pattern observed in stratified sample"
+      }
+    ]
+  },
+  "iris_biased_sample": {
+    "suggested_fds": [
+      {
+        "fd": "sepal_length,sepal_width -> petal_width",
+        "confidence": "medium",
+        "reasoning": "Biased sample shows similar dependencies"
+      }
+    ]
+  },
+  "iris_top50_sample": {
+    "suggested_fds": [
+      {
+        "fd": "petal_length,petal_width -> sepal_length",
+        "confidence": "low",
+        "reasoning": "Top 50 rows show weak dependency"
+      }
+    ]
+  },
+  "balance+scale_random_sample": {
+    "suggested_fds": [
+      {
+        "fd": "left_weight,left_distance,right_weight,right_distance -> class",
+        "confidence": "high",
+        "reasoning": "In the balance+scale sample, the combination of weights and distances uniquely determines the class (L, B, R). This is consistent with domain knowledge of balance scales."
+      },
+      {
+        "fd": "left_weight,left_distance -> right_weight",
+        "confidence": "low",
+        "reasoning": "There is some variation in right_weight for the same left_weight and left_distance, so this dependency is weak."
+      }
+    ]
+  },
+  "balance+scale_stratified_sample": {
+    "suggested_fds": [
+      {
+        "fd": "left_weight,left_distance,right_weight,right_distance -> class",
+        "confidence": "high",
+        "reasoning": "Stratified sample confirms the strong dependency on class"
+      }
+    ]
+  },
+  "balance+scale_biased_sample": {
+    "suggested_fds": [
+      {
+        "fd": "left_weight,left_distance,right_weight,right_distance -> class",
+        "confidence": "high",
+        "reasoning": "Biased sample also shows this dependency"
+      }
+    ]
+  },
+  "balance+scale_top50_sample": {
+    "suggested_fds": [
+      {
+        "fd": "left_weight,left_distance,right_weight,right_distance -> class",
+        "confidence": "high",
+        "reasoning": "Top 50 rows confirm the dependency"
+      }
+    ]
+  },
+  "abalone_random_sample": {
+    "suggested_fds": [
+      {
+        "fd": "sex -> whole_weight",
+        "confidence": "low",
+        "reasoning": "While sex may influence size and weight, the sample shows overlapping weights between sexes, so this FD is not strongly supported."
+      },
+      {
+        "fd": "length,diameter,height -> whole_weight",
+        "confidence": "medium",
+        "reasoning": "Physical dimensions are likely predictive of whole_weight in abalones. In this sample, similar dimensions correspond to similar weights, though there may be small deviations."
+      }
+    ]
+  },
+  "abalone_stratified_sample": {
+    "suggested_fds": [
+      {
+        "fd": "length,diameter,height -> whole_weight",
+        "confidence": "medium",
+        "reasoning": "Stratified sample shows dimensions predict weight"
+      }
+    ]
+  },
+  "abalone_biased_sample": {
+    "suggested_fds": [
+      {
+        "fd": "length,diameter,height -> whole_weight",
+        "confidence": "medium",
+        "reasoning": "Biased sample confirms dimensional dependencies"
+      }
+    ]
+  },
+  "abalone_top50_sample": {
+    "suggested_fds": [
+      {
+        "fd": "length,diameter,height -> whole_weight",
+        "confidence": "medium",
+        "reasoning": "Top 50 rows show similar patterns"
+      }
+    ]
+  }
+}

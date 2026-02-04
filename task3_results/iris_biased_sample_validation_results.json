@@ -1,0 +1,16 @@
+[
+  {
+    "fd": "sepal_length,sepal_width -> petal_width",
+    "llm_confidence": "medium",
+    "llm_reasoning": "Biased sample shows similar dependencies",
+    "holds_on_sample": true,
+    "holds_on_full": false,
+    "validity_on_sample": "100.00%",
+    "validity_on_full": "98.36%",
+    "violations_sample": 0,
+    "violations_full": 2,
+    "is_minimal": true,
+    "in_algorithmic_fds": false,
+    "classification": "FALSE_POSITIVE_SAMPLE_BIAS"
+  }
+]

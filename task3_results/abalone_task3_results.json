@@ -1,0 +1,24 @@
+{
+  "suggested_fds": [
+    {
+      "fd": "length, diameter, height -> whole_weight",
+      "confidence": "medium",
+      "reasoning": "In the sample, abalone with identical length, diameter, and height values consistently have the same whole_weight. This matches domain intuition that physical dimensions largely determine total weight, though minor biological variation could exist outside the sample."
+    },
+    {
+      "fd": "whole_weight -> shucked_weight",
+      "confidence": "low",
+      "reasoning": "For very similar whole_weight values in the sample, shucked_weight is often similar and sometimes identical, suggesting a weak dependency. However, there are plausible cases where two abalones with the same whole_weight could differ in shucked_weight."
+    },
+    {
+      "fd": "whole_weight -> shell_weight",
+      "confidence": "low",
+      "reasoning": "The sample suggests that shell_weight increases consistently with whole_weight, and repeated whole_weight values do not show conflicting shell_weight values in the sample. Still, this relationship is likely approximate rather than strictly functional."
+    },
+    {
+      "fd": "length, diameter -> height",
+      "confidence": "low",
+      "reasoning": "In the sample, certain (length, diameter) combinations map to a single height value, but this is likely coincidental given biological variability. Thus, this FD is weak and sample-dependent."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "fd": "petal_length,petal_width -> sepal_length",
+    "llm_confidence": "low",
+    "llm_reasoning": "Top 50 rows show weak dependency",
+    "holds_on_sample": false,
+    "holds_on_full": false,
+    "validity_on_sample": "33.33%",
+    "validity_on_full": "25.93%",
+    "violations_sample": 4,
+    "violations_full": 20,
+    "is_minimal": true,
+    "in_algorithmic_fds": false,
+    "classification": "FALSE_POSITIVE_MISLEADING"
+  }
+]

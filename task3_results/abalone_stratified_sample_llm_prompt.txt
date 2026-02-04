@@ -1,0 +1,53 @@
+You are a database expert analyzing a dataset called 'abalone'.
+
+I'm showing you a SAMPLE of 49 rows from this dataset.
+
+COLUMNS:
+  - sex: object, 3 unique values, examples: ['F', 'I', 'M']
+  - length: float64, 34 unique values, examples: [0.665, 0.605, 0.475, 0.505, 0.58]
+  - diameter: float64, 34 unique values, examples: [0.54, 0.485, 0.38, 0.41, 0.455]
+  - height: float64, 21 unique values, examples: [0.195, 0.165, 0.145, 0.15, 0.12]
+  - whole_weight: float64, 48 unique values, examples: [1.764, 1.0735, 0.57, 0.6345, 0.94]
+  - shucked_weight: float64, 49 unique values, examples: [0.8505, 0.437, 0.167, 0.243, 0.399]
+  - viscera_weight: float64, 47 unique values, examples: [0.3615, 0.205, 0.118, 0.1335, 0.257]
+  - shell_weight: float64, 43 unique values, examples: [0.47, 0.33, 0.187, 0.215, 0.265]
+  - rings: int64, 13 unique values, examples: [11, 14, 17, 13, 9]
+
+SAMPLE DATA (first 10 rows):
+  sex  length  diameter  height  whole_weight  shucked_weight  viscera_weight  shell_weight  rings
+0   F   0.665     0.540   0.195        1.7640          0.8505          0.3615        0.4700     11
+1   F   0.605     0.485   0.165        1.0735          0.4370          0.2050        0.3300     14
+2   F   0.475     0.380   0.145        0.5700          0.1670          0.1180        0.1870     11
+3   F   0.505     0.410   0.150        0.6345          0.2430          0.1335        0.2150     17
+4   F   0.580     0.455   0.120        0.9400          0.3990          0.2570        0.2650     11
+5   F   0.390     0.300   0.100        0.2650          0.1075          0.0600        0.0865     13
+6   F   0.660     0.500   0.175        1.3275          0.5560          0.2805        0.4085      9
+7   F   0.500     0.440   0.155        0.7420          0.2025          0.2005        0.2115     14
+8   F   0.625     0.490   0.190        1.7015          0.7465          0.4105        0.3855     11
+9   F   0.605     0.485   0.160        1.0565          0.3700          0.2355        0.3550     10
+
+Based ONLY on this sample, suggest functional dependencies (FDs) that you think are likely to hold.
+
+A functional dependency X -> Y means: "if two rows have the same value for X, they must have the same value for Y"
+
+Please provide:
+1. A list of functional dependencies you think are likely (format: "Column1,Column2 -> Column3")
+2. Your confidence level for each (high/medium/low)
+3. Your reasoning for each FD
+
+Important:
+- Only suggest FDs based on what you see in THIS SAMPLE
+- Consider domain knowledge (e.g., StudentID -> Email makes sense)
+- Avoid trivial dependencies (like Column -> Column)
+- Focus on meaningful relationships
+
+Please format your response as JSON:
+{
+  "suggested_fds": [
+    {
+      "fd": "LHS -> RHS",
+      "confidence": "high/medium/low",
+      "reasoning": "explanation"
+    }
+  ]
+}
